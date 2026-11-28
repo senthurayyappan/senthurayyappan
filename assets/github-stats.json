@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-27T16:48:22.680Z",
+  "generated_at": "2026-11-28T15:40:18.623Z",
   "window_days": 30,
-  "compared_against": "2026-10-28",
+  "compared_against": "2026-10-29",
   "tiles": [
     {
       "label": "Contributions",
       "value": 9618,
-      "delta": 286,
-      "baseline": 9332
+      "delta": 261,
+      "baseline": 9357
     },
     {
       "label": "Pull requests",
       "value": 915,
-      "delta": 42,
-      "baseline": 873
+      "delta": 40,
+      "baseline": 875
     },
     {
       "label": "Stars",
@@ -29,7 +29,7 @@
     }
   ],
   "snapshot": {
-    "date": "2026-11-27",
+    "date": "2026-11-28",
     "contributions": 9618,
     "restricted": 6219,
     "pullRequests": 915,
