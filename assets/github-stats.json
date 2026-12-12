@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-11T23:43:04.945Z",
+  "generated_at": "2026-12-12T22:27:08.235Z",
   "window_days": 30,
-  "compared_against": "2026-11-11",
+  "compared_against": "2026-11-12",
   "tiles": [
     {
       "label": "Contributions",
       "value": 9630,
-      "delta": 237,
-      "baseline": 9393
+      "delta": 230,
+      "baseline": 9400
     },
     {
       "label": "Pull requests",
       "value": 918,
-      "delta": 36,
-      "baseline": 882
+      "delta": 34,
+      "baseline": 884
     },
     {
       "label": "Stars",
-      "value": 943,
+      "value": 944,
       "delta": 6,
-      "baseline": 937
+      "baseline": 938
     },
     {
       "label": "Forks",
-      "value": 571,
-      "delta": 2,
+      "value": 572,
+      "delta": 3,
       "baseline": 569
     }
   ],
   "snapshot": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "contributions": 9630,
     "restricted": 6231,
     "pullRequests": 918,
-    "stars": 943,
-    "forks": 571,
+    "stars": 944,
+    "forks": 572,
     "repositories": [
       {
         "name": "senthurayyappan/anton",
@@ -273,8 +273,8 @@
       },
       {
         "name": "neurobionics/opensourceleg",
-        "stars": 127,
-        "forks": 78
+        "stars": 128,
+        "forks": 79
       },
       {
         "name": "neurobionics/onshape-robotics-toolkit",
